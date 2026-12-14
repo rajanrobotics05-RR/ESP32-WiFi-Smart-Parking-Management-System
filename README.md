@@ -163,4 +163,8 @@ This project is provided for educational and demonstration purposes. You may ada
 
 ---
 
+![ESP32 Smart Parking Management System - Rajan Robotics](ESP32_Smart_Parking_Management_System.png)
+
+---
+
 Rajan Robotics – Vision to Reality
